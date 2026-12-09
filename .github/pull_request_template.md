@@ -1,11 +1,11 @@
 ## What's Changed
 
-- [Briefly describe the core features, fixes, or refactoring included in this pull request]
+<!-- - Briefly describe the core features, fixes, or refactoring included in this pull request-->
 
 ## Related Issue
 
-- Fixes/Closes #[issue number] or 'None' if not applicable
-- Other references, if any
+- Fixes # <!-- Issue Number or 'None' if not applicable-->
+<!-- - Other references, if any-->
 
 ## Checklist
 

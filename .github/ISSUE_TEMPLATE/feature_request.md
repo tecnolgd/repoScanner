@@ -8,8 +8,8 @@ assignees: ''
 
 ### Description
 
-A clear and concise description of what the problem is.
+<!-- A clear and concise description of what the problem is.-->
 
 ### Solution
 
-A clear and concise description of what you want to happen.
+<!-- A clear and concise description of what you want to happen.-->

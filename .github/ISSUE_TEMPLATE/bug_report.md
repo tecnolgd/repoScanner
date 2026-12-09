@@ -8,15 +8,15 @@ assignees: ''
 
 ### Description
 
-A clear and concise description of what the bug is.
+<!-- A clear and concise description of what the bug is.-->
 
 ### Steps to Reproduce
 
-1. Go to '...'
-2. Run '...'
-3. See error
+1. <!-- Go to '...'-->
+<!-- 2. Run '...'-->
+<!-- 3. See error-->
 
 ### Environment
 
-- OS: [e.g. Windows / WSL / Linux]
-- Compiler Version: [e.g. g++ 13.0/Python 3.12.3]
+- OS: <!-- Linux, Windows, etc.-->
+- Compiler Version: <!-- e.g. g++ 13.0 / Python 3.12.3-->
